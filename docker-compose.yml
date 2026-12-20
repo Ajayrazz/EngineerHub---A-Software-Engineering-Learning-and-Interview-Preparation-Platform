@@ -57,7 +57,7 @@ services:
       retries: 20
 
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.2
+    image: quay.io/keycloak/keycloak:26.8.3
     restart: unless-stopped
     command: ["start-dev", "--import-realm"]   # dev mode only; prod uses `start` with TLS + strict hostname
     depends_on:
